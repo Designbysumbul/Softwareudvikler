@@ -4,51 +4,45 @@ import './App.css'
 function App() {
   return (
     <main className="page">
-
       {/* NAVIGATION */}
       <nav className="navigation">
         <a href="#top" className="brand">SSF<span>.</span></a>
-
         <div className="nav-links">
-          <a href="#about">ABOUT</a>
-          <a href="#application">APPLICATION</a>
-          <a href="#contact">CONTACT</a>
+          <a href="#about">OM MIG</a>
+          <a href="#application">ANSØGNING</a>
+          <a href="#contact">KONTAKT</a>
         </div>
-
         <span className="availability">
           <span className="status-dot"></span>
-          OPEN TO OPPORTUNITIES
+          ÅBEN FOR NYE MULIGHEDER
         </span>
       </nav>
 
       {/* HERO */}
       <section className="hero" id="top">
         <div className="hero-content">
-          <p className="eyebrow">SOFTWARE DEVELOPER · AI & AUTOMATION</p>
-
+          <p className="eyebrow">SOFTWAREUDVIKLING · AI & AUTOMATISERING</p>
           <h1>
-            Creative mind.
+            Kreativt mindset.
             <br />
-            <span>Developer</span>
+            <span>Udvikler</span>
             <br />
-            in progress<span className="blue-dot">.</span>
+            i udvikling<span className="blue-dot">.</span>
           </h1>
-
           <p className="hero-description">
-            Exploring software, AI and automation to turn ideas into practical solutions. Ready to help build technology that makes everyday work easier.
+            Jeg udforsker software, AI og automatisering for at omsætte idéer til
+            praktiske løsninger. Jeg er klar til at være med til at udvikle
+            teknologi, der gør hverdagen lettere.
           </p>
-
           <div className="hero-actions">
-            <a href="#application" className="primary-button">
-              DISCOVER MY APPLICATION ↘
-            </a>
+            <a href="#application" className="primary-button">LÆS MIN ANSØGNING ↘</a>
             <a
               href="https://portfolio2.designbysumbul.dk/"
               target="_blank"
               rel="noopener noreferrer"
               className="secondary-button"
             >
-              VIEW PORTFOLIO ↗
+              SE MIN PORTFØLJE ↗
             </a>
           </div>
         </div>
@@ -56,167 +50,122 @@ function App() {
         <div className="hero-visual">
           <div className="code-card">
             <div className="code-header">
-              <div className="code-dots">
-                <span></span><span></span><span></span>
-              </div>
-              <span>developer.ts</span>
+              <div className="code-dots"><span></span><span></span><span></span></div>
+              <span>udvikler.ts</span>
             </div>
-
             <div className="code-content">
-              <p><span className="code-purple">const</span> developer = {'{'}</p>
-              <p className="indent"><span className="code-blue">name</span>: <span className="code-green">'Shabana'</span>,</p>
-              <p className="indent"><span className="code-blue">background</span>: <span className="code-green">'Multimedia Designer'</span>,</p>
-              <p className="indent"><span className="code-blue">skills</span>: [</p>
+              <p><span className="code-purple">const</span> udvikler = {'{'}</p>
+              <p className="indent"><span className="code-blue">navn</span>: <span className="code-green">'Shabana'</span>,</p>
+              <p className="indent"><span className="code-blue">baggrund</span>: <span className="code-green">'Multimediedesigner'</span>,</p>
+              <p className="indent"><span className="code-blue">kompetencer</span>: [</p>
               <p className="indent2"><span className="code-green">'HTML, CSS'</span>,</p>
               <p className="indent2"><span className="code-green">'JavaScript'</span>,</p>
               <p className="indent2"><span className="code-green">'TypeScript'</span>,</p>
               <p className="indent2"><span className="code-green">'React'</span>,</p>
               <p className="indent2"><span className="code-green">'Python'</span></p>
               <p className="indent">],</p>
-              <p className="indent"><span className="code-blue">ai</span>: <span className="code-green">'Development partner'</span>,</p>
+              <p className="indent"><span className="code-blue">ai</span>: <span className="code-green">'Sparringspartner'</span>,</p>
               <p>{'}'}</p>
             </div>
-
             <div className="code-footer">
-              <span>● AI-DRIVEN</span>
-              <span>CURIOUS / PRACTICAL</span>
+              <span>● AI-DREVET</span>
+              <span>NYSGERRIG / PRAKTISK</span>
             </div>
           </div>
-
-          <div className="hero-index">01 — INTRODUCTION</div>
+          <div className="hero-index">01 — INTRODUKTION</div>
         </div>
 
         <div className="hero-bottom">
-          <span>SCROLL TO EXPLORE</span>
-          <span>55°29' N — KOLDING, DENMARK</span>
+          <span>RUL NED FOR AT UDFORSKE</span>
+          <span>55°29' N — KOLDING, DANMARK</span>
         </div>
       </section>
 
-      {/* PROFILE */}
+      {/* PROFIL */}
       <section className="profile-section" id="about">
         <div className="section-label">
-          <span>01 / PROFILE</span>
-          <span>A LITTLE ABOUT ME</span>
+          <span>01 / PROFIL</span>
+          <span>LIDT OM MIG</span>
         </div>
-
         <div className="profile-grid">
           <div>
-            <h2>
-              Design thinking.
-              <br />
-              <span>Technical curiosity.</span>
-            </h2>
+            <h2>Designforståelse.<br /><span>Teknisk nysgerrighed.</span></h2>
           </div>
-
           <div className="profile-text">
             <p>
-              I am a Multimedia Designer with a strong interest in
-              software development, web technologies and digital
-              problem-solving. My background combines design,
-              technical understanding and a user-oriented mindset.
+              Jeg er uddannet multimediedesigner med stor interesse for
+              softwareudvikling, webteknologier og digital problemløsning.
+              Min baggrund kombinerer design, teknisk forståelse og en
+              brugerorienteret tilgang.
             </p>
             <p>
-              I enjoy exploring new technologies, experimenting
-              with code and challenging myself to learn something
-              new. I am now looking to turn that interest into
-              the next step of my professional career.
+              Jeg kan godt lide at udforske nye teknologier, eksperimentere
+              med kode og udfordre mig selv til at lære nyt. Nu ønsker jeg
+              at gøre denne interesse til næste skridt i min karriere.
             </p>
           </div>
         </div>
       </section>
 
-      {/* SKILLS */}
+      {/* KOMPETENCER */}
       <section className="skills-section">
         <div className="section-label">
-          <span>02 / TOOLBOX</span>
-          <span>TECHNOLOGIES & SKILLS</span>
+          <span>02 / VÆRKTØJSKASSE</span>
+          <span>TEKNOLOGIER OG KOMPETENCER</span>
         </div>
-
         <div className="skills-grid">
-          <div className="skill-item">
-            <span>01</span>
-            <h3>HTML & CSS</h3>
-            <p>Web structure and styling</p>
-          </div>
-          <div className="skill-item">
-            <span>02</span>
-            <h3>JavaScript</h3>
-            <p>Programming and interaction</p>
-          </div>
-          <div className="skill-item">
-            <span>03</span>
-            <h3>TypeScript</h3>
-            <p>Currently developing my skills</p>
-          </div>
-          <div className="skill-item">
-            <span>04</span>
-            <h3>React</h3>
-            <p>Learning through practical projects</p>
-          </div>
-          <div className="skill-item">
-            <span>05</span>
-            <h3>Python</h3>
-            <p>Independent learning</p>
-          </div>
-          <div className="skill-item">
-            <span>06</span>
-            <h3>UX / UI</h3>
-            <p>User-centred digital experiences</p>
-          </div>
+          <div className="skill-item"><span>01</span><h3>HTML & CSS</h3><p>Webstruktur og styling</p></div>
+          <div className="skill-item"><span>02</span><h3>JavaScript</h3><p>Programmering og interaktion</p></div>
+          <div className="skill-item"><span>03</span><h3>TypeScript</h3><p>Udvikler løbende mine kompetencer</p></div>
+          <div className="skill-item"><span>04</span><h3>React</h3><p>Læring gennem praktiske projekter</p></div>
+          <div className="skill-item"><span>05</span><h3>Python</h3><p>Selvstændig læring</p></div>
+          <div className="skill-item"><span>06</span><h3>UX / UI</h3><p>Brugerorienterede digitale oplevelser</p></div>
         </div>
       </section>
 
-      {/* APPLICATION */}
+      {/* ANSØGNING */}
       <section className="application-section" id="application">
         <div className="section-label">
-          <span>03 / MY APPLICATION</span>
-          <span>WHY NORDIC MASKIN & RAIL?</span>
+          <span>03 / MIN ANSØGNING</span>
+          <span>HVORFOR NORDIC MASKIN & RAIL?</span>
         </div>
 
         <div className="application-heading">
-          <p className="eyebrow">A PERSONAL APPLICATION</p>
-          <h2>Dear Nordic Maskin & Rail,</h2>
+          <p className="eyebrow">EN PERSONLIG ANSØGNING</p>
+          <h2>Kære Nordic Maskin & Rail,</h2>
           <p>
-            I would like to bring my curiosity, creativity and
-            technical ambition into your software development team.
+            Jeg vil gerne bidrage med min nysgerrighed, kreativitet og tekniske
+            interesse til jeres softwareudvikling.
           </p>
         </div>
 
         <article className="application-block">
           <span className="section-number">01</span>
           <div>
-            <h3>From design to development</h3>
-
+            <h3>Fra design til udvikling</h3>
             <p>
-              During my Multimedia Design education, I deliberately
-              chose to focus on web development, where I gained
-              practical experience with HTML, CSS and JavaScript,
-              alongside UX/UI design and digital problem-solving.
+              Under min uddannelse som multimediedesigner valgte jeg bevidst
+              at fokusere på webudvikling, hvor jeg fik praktisk erfaring med
+              HTML, CSS og JavaScript samt UX/UI-design og digital problemløsning.
             </p>
-
             <p>
-              During my education, I discovered a genuine interest
-              in programming. After graduating, I continued
-              exploring this interest in my spare time, independently
-              developing my skills in JavaScript, TypeScript and Python.
-              I enjoy learning new technologies, experimenting with
-              code and continuously challenging myself to improve.
+              Under uddannelsen opdagede jeg en stor interesse for programmering.
+              Efter endt uddannelse har jeg fortsat med at udforske området i min
+              fritid og selvstændigt udvikle mine kompetencer inden for JavaScript,
+              TypeScript og Python. Jeg motiveres af at lære nye teknologier,
+              eksperimentere med kode og løbende blive dygtigere.
             </p>
-
             <p>
-              I further developed these skills during my internship
-              at Alflow Scandinavia, where I worked with website
-              development, functionality and user experience.
-              My main project was redesigning the Saniflex website,
-              which received the highest grade.
+              Jeg videreudviklede mine kompetencer under mit praktikforløb hos
+              Alflow Scandinavia, hvor jeg arbejdede med webudvikling, funktionalitet
+              og brugeroplevelse. Mit hovedprojekt var redesign af Saniflex' website,
+              som blev bedømt med karakteren 12.
             </p>
-
             <p>
-              Although my career so far has primarily taken me in
-              the direction of digital marketing and communication,
-              my interest in web development has remained strong.
-              I am now looking for an opportunity to make development
-              a bigger part of my professional career.
+              Selvom min hidtidige karriere primært har været inden for digital
+              marketing og kommunikation, har interessen for webudvikling hele tiden
+              været der. Nu søger jeg en mulighed for at gøre udvikling til en større
+              del af mit arbejdsliv.
             </p>
           </div>
         </article>
@@ -224,18 +173,24 @@ function App() {
         <article className="application-block">
           <span className="section-number">02</span>
           <div>
-            <h3>Building practical software with AI</h3>
-
+            <h3>Praktisk softwareudvikling med AI</h3>
             <p>
-              What attracts me to Nordic Maskin & Rail is the opportunity to develop software that supports real business processes. I find it exciting that you build your own systems and give employees practical tools that make everyday work easier.
+              Det, der især tiltrækker mig ved Nordic Maskin & Rail, er muligheden
+              for at udvikle software, der understøtter konkrete arbejdsgange.
+              Jeg synes, det er spændende, at I bygger jeres egne systemer og giver
+              medarbejderne praktiske værktøjer, der gør hverdagen lettere.
             </p>
-
             <p>
-              The combination of software development, AI and automation is particularly interesting to me. I would love to help turn new ideas and colleagues' feedback into useful features, integrations and improvements that have a direct impact on how the company works.
+              Kombinationen af softwareudvikling, AI og automatisering tiltaler mig
+              særligt. Jeg vil gerne være med til at omsætte nye idéer og kollegernes
+              feedback til brugbare funktioner, integrationer og forbedringer, der
+              har en direkte betydning for virksomhedens arbejdsgange.
             </p>
-
             <p>
-              I am also motivated by the close connection between developers and the people who use the software. Understanding their needs, testing improvements and seeing how solutions work in practice is an approach I find meaningful.
+              Jeg motiveres også af den tætte kontakt mellem udviklere og de mennesker,
+              der bruger løsningerne. At forstå deres behov, afprøve forbedringer og
+              se, hvordan løsningerne fungerer i praksis, er en tilgang, jeg finder
+              meningsfuld.
             </p>
           </div>
         </article>
@@ -243,102 +198,86 @@ function App() {
         <article className="application-block">
           <span className="section-number">03</span>
           <div>
-            <h3>Creative thinking meets technical problem-solving</h3>
-
+            <h3>Kreativ tænkning og teknisk problemløsning</h3>
             <p>
-              I bring a combination of creative thinking, technical curiosity and a user-focused mindset. I actively use AI as a development partner when coding: to understand code, explore possible solutions, troubleshoot errors and improve functionality. I believe it is important to understand, test and evaluate the solutions AI helps create.
+              Jeg bidrager med en kombination af kreativ tænkning, teknisk nysgerrighed
+              og forståelse for brugerens behov. Jeg bruger aktivt AI som sparringspartner
+              i forbindelse med kodning – blandt andet til at forstå kode, undersøge
+              mulige løsninger, fejlfinde og forbedre funktionalitet. For mig er det
+              vigtigt at forstå, teste og vurdere de løsninger, AI hjælper med at skabe.
             </p>
-
             <p>
-              In my previous role at Bixter.Work, I developed an AI-generated brand mascot and created animated content using HeyGen. This gave me practical experience exploring how AI can support creative workflows and make production more efficient. I am eager to apply that curiosity to software development, automation and integrations.
+              I min tidligere stilling hos Bixter.Work udviklede jeg en AI-genereret
+              brandmaskot og producerede animeret indhold ved hjælp af HeyGen. Det gav
+              mig praktisk erfaring med at undersøge, hvordan AI kan understøtte kreative
+              arbejdsgange og effektivisere produktionen. Jeg vil gerne overføre den
+              nysgerrighed til softwareudvikling, automatisering og integrationer.
             </p>
-
             <p>
-              My experience with HTML, CSS, JavaScript, WordPress and UX/UI gives me a foundation in web development, while I continue to build my skills in TypeScript, React and Python. I also enjoy technical troubleshooting and have an interest in PC hardware. I am motivated to learn your systems, work closely with users and grow through sparring with your external developer.
+              Min erfaring med HTML, CSS, JavaScript, WordPress og UX/UI giver mig et
+              fundament inden for webudvikling, mens jeg fortsat opbygger mine kompetencer
+              i TypeScript, React og Python. Jeg interesserer mig også for teknisk
+              fejlfinding og PC-hardware. Jeg er motiveret for at lære jeres systemer
+              at kende, samarbejde tæt med brugerne og udvikle mig gennem faglig sparring
+              med jeres eksterne udvikler.
             </p>
           </div>
         </article>
 
-        {/* CLOSING */}
+        {/* AFSLUTNING */}
         <div className="closing">
-          <p className="eyebrow">THE NEXT CHAPTER</p>
-          <h2>Let's build something useful.</h2>
-
+          <p className="eyebrow">NÆSTE KAPITEL</p>
+          <h2>Lad os udvikle noget brugbart.</h2>
           <p>
-            I would love the opportunity to grow as a software
-            developer at Nordic Maskin & Rail and become part of a team where I can contribute, learn and develop my technical skills. I am excited by the opportunity to work with AI, improve existing software and help create solutions that support colleagues in their everyday work.
+            Jeg vil sætte stor pris på muligheden for at udvikle mig som
+            softwareudvikler hos Nordic Maskin & Rail og blive en del af et team,
+            hvor jeg både kan bidrage, lære og styrke mine tekniske kompetencer.
+            Jeg ser frem til at arbejde med AI, forbedre eksisterende software og
+            være med til at skabe løsninger, der hjælper kollegerne i hverdagen.
           </p>
-
           <p>
-            I know that I still have a lot to learn, but I see
-            that as one of my greatest motivations. I bring curiosity,
-            dedication and a strong willingness to improve, and I am
-            ready to put in the effort required to become a valuable
-            part of the team.
+            Jeg ved, at jeg stadig har meget at lære, men netop det ser jeg som en
+            af mine største drivkræfter. Jeg kommer med nysgerrighed, engagement og
+            en stærk vilje til at udvikle mig, og jeg er klar til at lægge den indsats,
+            der skal til for at blive en værdifuld del af teamet.
           </p>
-
           <p>
-            For me, this position is more than just an opportunity
-            to work with code. It is an opportunity to turn a genuine
-            interest into a career, contribute with my own perspective
-            and help develop technology with a meaningful purpose.
+            For mig er stillingen mere end en mulighed for at arbejde med kode.
+            Det er en mulighed for at gøre en oprigtig interesse til en karriere,
+            bidrage med mit eget perspektiv og være med til at udvikle teknologi,
+            der skaber værdi i praksis.
           </p>
-
-          <p>
-            I look forward to the possibility of discussing how
-            I could contribute to your team.
-          </p>
-
+          <p>Jeg ser frem til muligheden for at uddybe, hvordan jeg kan bidrage til jeres team.</p>
           <p className="signature">
-            Best regards,<br />
+            Med venlig hilsen,<br />
             <strong>Shabana Sumbul Samey Foss</strong>
           </p>
-
           <p className="cv-note">
-            My CV is attached and provides further details about
-            my professional experience, education and skills.
+            Mit CV er vedhæftet og indeholder flere oplysninger om min erfaring,
+            uddannelse og mine kompetencer.
           </p>
         </div>
       </section>
 
-      {/* CONTACT */}
+      {/* KONTAKT */}
       <footer className="contact-section" id="contact">
         <div>
-          <p className="eyebrow">LET'S CONNECT</p>
-          <h2>Let's solve something together?</h2>
-          <p>I'd love to hear from you.</p>
+          <p className="eyebrow">LAD OS TALE SAMMEN</p>
+          <h2>Skal vi løse noget sammen?</h2>
+          <p>Jeg vil meget gerne høre fra jer.</p>
         </div>
-
         <div className="contact-links">
-          <a href="mailto:shabanasumbul1@hotmail.com">
-            EMAIL ↗
-          </a>
-          <a href="tel:+4520167590">
-            PHONE ↗
-          </a>
-          <a
-            href="https://portfolio2.designbysumbul.dk/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            PORTFOLIO ↗
-          </a>
-          <a
-            href="https://www.linkedin.com/in/shabana-samey-foss-6a9132172/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            LINKEDIN ↗
-          </a>
+          <a href="mailto:shabanasumbul1@hotmail.com">E-MAIL ↗</a>
+          <a href="tel:+4520167590">TELEFON ↗</a>
+          <a href="https://portfolio2.designbysumbul.dk/" target="_blank" rel="noopener noreferrer">PORTFØLJE ↗</a>
+          <a href="https://www.linkedin.com/in/shabana-samey-foss-6a9132172/" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a>
         </div>
-
         <div className="footer-bottom">
           <span>SHABANA SUMBUL SAMEY FOSS</span>
-          <span>DESIGNED & DEVELOPED WITH CURIOSITY.</span>
+          <span>DESIGNET OG UDVIKLET MED NYSGERRIGHED.</span>
           <span>2026</span>
         </div>
       </footer>
-
     </main>
   )
 }
